@@ -1,0 +1,112 @@
+{
+  "0": {
+    "name": "Cercospora / Alternaria Leaf Spot",
+    "crop": "Black / Brown Leaf Spot",
+    "symptoms": "Dark brown or black necrotic lesions with target rings and yellow chlorotic halos on leaf surfaces.",
+    "organic_cure": "Apply Neem Seed Kernel Extract (NSKE 5%) spray.",
+    "chemical_cure": "Spray Mancozeb 75 WP @ 2.5g/L water.",
+    "prevention": "Avoid overhead watering and destroy infected fallen leaves.",
+    "treatment": "Apply Neem Seed Kernel Extract (5%) or spray Mancozeb 75 WP @ 2.5g/L.",
+    "severity": "high"
+  },
+  "1": {
+    "name": "Potato Early Blight (Alternaria solani)",
+    "crop": "Potato",
+    "symptoms": "Concentric brown-black dark target-board rings on older leaf blades with surrounding yellow chlorotic halo.",
+    "organic_cure": "Apply Neem seed kernel extract (NSKE 5%) or Trichoderma viride @ 5g/L.",
+    "chemical_cure": "Spray Mancozeb 75 WP @ 2g/L or Copper Oxychloride @ 2.5g/L.",
+    "prevention": "Practice 3-year crop rotation and avoid overhead watering.",
+    "treatment": "Apply Neem seed kernel extract (5%) or spray Mancozeb 75 WP @ 2g/L.",
+    "severity": "medium"
+  },
+  "2": {
+    "name": "Tomato Leaf Mold (Passalora fulva)",
+    "crop": "Tomato",
+    "symptoms": "Pale green or yellow chlorotic spots on upper leaf surface with velvety olive-green fungus underside.",
+    "organic_cure": "Spray baking soda solution (5g/L) or Neem oil (5ml/L).",
+    "chemical_cure": "Spray Copper Oxychloride 50 WP @ 3g/L or Azoxystrobin @ 1ml/L.",
+    "prevention": "Ensure good ventilation, wider plant spacing, and prune lower leaves.",
+    "treatment": "Spray baking soda solution (1 tbsp/gal) or Copper Oxychloride 50 WP @ 3g/L.",
+    "severity": "high"
+  },
+  "3": {
+    "name": "Rice Blast (Magnaporthe oryzae)",
+    "crop": "Rice / Paddy",
+    "symptoms": "Diamond-shaped or spindle-shaped lesions on leaves with reddish-brown margins and ash-gray center.",
+    "organic_cure": "Apply Panchagavya spray (3%) or sour buttermilk solution (10%).",
+    "chemical_cure": "Spray Tricyclazole 75 WP @ 0.6g/L or Isoprothiolane @ 1.5ml/L.",
+    "prevention": "Avoid excess nitrogen fertilizer and use blast-resistant seeds.",
+    "treatment": "Apply Panchagavya spray (3%) or Tricyclazole 75 WP @ 0.6g/L.",
+    "severity": "high"
+  },
+  "4": {
+    "name": "Wheat Stripe Rust (Puccinia striiformis)",
+    "crop": "Wheat",
+    "symptoms": "Bright yellow-orange powdery pustules arranged in linear stripes along the leaf blade veins.",
+    "organic_cure": "Spray fermented sour buttermilk solution (10%).",
+    "chemical_cure": "Spray Propiconazole 25 EC @ 1ml/L water.",
+    "prevention": "Sow rust-resistant varieties and avoid late sowing.",
+    "treatment": "Spray fermented sour buttermilk solution (10%) or Propiconazole 25 EC @ 1ml/L.",
+    "severity": "high"
+  },
+  "5": {
+    "name": "Maize Northern Leaf Blight (Exserohilum turcicum)",
+    "crop": "Maize / Corn",
+    "symptoms": "Elliptical long grayish-green or tan lesions (2.5-15cm long) appearing first on lower leaves.",
+    "organic_cure": "Foliar spray of Neem seed extract (NSKE 5%).",
+    "chemical_cure": "Spray Mancozeb 75 WP @ 2.5g/L water.",
+    "prevention": "Deep tillage post-harvest to bury crop residues.",
+    "treatment": "Foliar spray of Neem seed extract (5%) or Mancozeb 75 WP @ 2.5g/L.",
+    "severity": "medium"
+  },
+  "6": {
+    "name": "Cotton Leaf Curl Virus (CLCuV)",
+    "crop": "Cotton",
+    "symptoms": "Upward or downward cupping of leaves, leaf vein thickening, and cup-like leaf enations.",
+    "organic_cure": "Install yellow sticky traps (25 traps/acre) and spray Neem oil (5ml/L).",
+    "chemical_cure": "Spray Imidacloprid 17.8 SL @ 0.5ml/L to control whiteflies.",
+    "prevention": "Remove weed hosts and plant virus-resistant cotton hybrids.",
+    "treatment": "Install yellow sticky traps (25 traps/acre) and spray Imidacloprid 17.8 SL @ 0.5ml/L.",
+    "severity": "high"
+  },
+  "7": {
+    "name": "Brinjal Phomopsis Blight (Phomopsis vexans)",
+    "crop": "Brinjal",
+    "symptoms": "Circular to irregular brown spots on leaves with pale light centers containing tiny black pycnidia dots.",
+    "organic_cure": "Treat seeds with Trichoderma viride @ 4g/kg seed before sowing.",
+    "chemical_cure": "Spray Carbendazim 50 WP @ 1g/L water.",
+    "prevention": "Destroy affected fruits/leaves and practice 2-year crop rotation.",
+    "treatment": "Seed treatment with Trichoderma viride @ 4g/kg seed or Carbendazim 50 WP @ 1g/L.",
+    "severity": "medium"
+  },
+  "8": {
+    "name": "Chilli Leaf Curl Virus (ChiLCV)",
+    "crop": "Chilli",
+    "symptoms": "Severe curling, puckering, stunting, and reduction of leaf size with vein clearing.",
+    "organic_cure": "Install yellow sticky traps (20/acre) and spray Neem oil (5ml/L).",
+    "chemical_cure": "Spray Fipronil 5 SC @ 2ml/L to suppress thrips and whiteflies.",
+    "prevention": "Use vector-free nursery beds and silver reflective mulch.",
+    "treatment": "Install yellow sticky traps (20/acre) and spray Fipronil 5 SC @ 2ml/L.",
+    "severity": "high"
+  },
+  "9": {
+    "name": "Healthy Plant Leaf",
+    "crop": "Healthy Plant",
+    "symptoms": "Uniform vibrant green leaf color with normal venation and zero pathogenic spots.",
+    "organic_cure": "No treatment needed; apply Vermicompost for soil health.",
+    "chemical_cure": "No chemical treatment required.",
+    "prevention": "Maintain balanced NPK nutrition and proper field drainage.",
+    "treatment": "No treatment needed; maintain organic soil fertility using Vermicompost.",
+    "severity": "low"
+  },
+  "invalid": {
+    "name": "STATUS: INVALID_IMAGE",
+    "crop": "Invalid Image",
+    "symptoms": "Uploaded image is blurry, dark, or does not clearly show a plant leaf.",
+    "organic_cure": "Please upload a clear, well-lit photo of an affected plant leaf.",
+    "chemical_cure": "N/A - Non-agricultural image.",
+    "prevention": "Ensure good camera lighting and sharp focus on the leaf blade.",
+    "treatment": "Please upload a clear, well-lit photo of an affected leaf.",
+    "severity": "low"
+  }
+}
