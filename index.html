@@ -11,8 +11,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Custom Styles -->
+  <!-- Custom Styles (Fail-safe for Netlify & FastAPI) -->
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="static/styles.css">
 </head>
 <body>
 
@@ -495,6 +496,6 @@
   </main>
 
   <!-- App Script -->
-  <script src="app.js?v=20260812" charset="utf-8"></script>
+  <script src="app.js?v=20260812" onerror="this.onerror=null; this.src='static/app.js?v=20260812';" charset="utf-8"></script>
 </body>
 </html>
