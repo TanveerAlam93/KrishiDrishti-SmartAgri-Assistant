@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KrishiDrishti — Kisan Mitra (अन्नदाता सखा) | Google Antigravity SDK</title>
+  <meta name="description" content="KrishiDrishti - Autonomous AI Agent System & Smart Agriculture Assistant for Farmers in Jharkhand & All-India. Powered by Google Antigravity SDK.">
+  <!-- Modern Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Culturally Warm Header -->
+  <header class="top-header">
+    <div class="brand-container">
+      <div class="brand-logo">
+        <i class="fa-solid fa-seedling"></i>
+      </div>
+      <div>
+        <h1 class="brand-title" data-i18n="app_title">कृषिदृष्टि — किसान मित्र</h1>
+        <p class="brand-subtitle" data-i18n="app_subtitle">भारत के अन्नदाता को समर्पित • आपकी खेती का सच्चा साथी</p>
+      </div>
+    </div>
+
+    <!-- Header Controls (Theme, Voice & 10-Language Selector) -->
+    <div class="header-controls">
+      <button id="voiceToggle" class="control-btn voice-btn" title="Toggle Audio Voice Assistant" aria-label="Toggle Voice Assistant">
+        <i class="fa-solid fa-volume-high"></i>
+      </button>
+
+      <button id="themeToggle" class="control-btn theme-toggle-btn" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      
+      <div class="lang-box">
+        <i class="fa-solid fa-language lang-box-icon"></i>
+        <select id="languageSelect" class="lang-select" aria-label="Select Language">
+          <option value="hi" selected>🇮🇳 हिंदी - किसान मित्र</option>
+          <option value="khr">🌟 खोरठा (Khortha - झारखंड)</option>
+          <option value="nag">🌟 नागपुरी (Nagpuri - झारखंड)</option>
+          <option value="sat">🌟 ᱥᱟᱱᱛᱟᱲᱤ (Santhali)</option>
+          <option value="en">🌐 English (Kisan Mitra)</option>
+          <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="gu">ગુજરાતી (Gujarati)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- Real-time Agricultural Quick Metrics Bar -->
+  <section class="quick-metrics-bar" aria-label="Live Agricultural Overview">
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-icon green-icon"><i class="fa-solid fa-droplet"></i></div>
+        <div class="metric-info">
+          <span class="metric-label" data-i18n="metric_moisture">मिट्टी की नमी: 38%</span>
+          <span class="metric-status status-good">पर्याप्त (Optimal)</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon amber-icon"><i class="fa-solid fa-temperature-high"></i></div>
+        <div class="metric-info">
+          <span class="metric-label" data-i18n="metric_temp">तापमान: 28.5°C</span>
+          <span class="metric-status status-neutral">धूप (Sunny)</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon gold-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+        <div class="metric-info">
+          <span class="metric-label" data-i18n="metric_mandi_paddy">धान भाव: ₹2,250/क्विंटल</span>
+          <span class="metric-status status-up">⬆️ ₹40 आज वृद्धि</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon rose-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="metric-info">
+          <span class="metric-label" data-i18n="metric_shield">सुरक्षा कवच: सक्रिय 🛡️</span>
+          <span class="metric-status status-good">Google Antigravity SDK</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emotionally Connected Navigation Tabs -->
+  <nav class="quick-nav-container" aria-label="Feature Navigation">
+    <div class="quick-nav-grid">
+      <div class="quick-card active" data-tab="tab-agronomist" id="nav-tab-agronomist">
+        <div class="quick-icon icon-green"><i class="fa-solid fa-handshake-angle"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_agronomist">🤝 किसान मित्र</div>
+          <div class="quick-sub" data-i18n="sub_agronomist">आपकी खेती का सच्चा साथी</div>
+        </div>
+      </div>
+
+      <div class="quick-card" data-tab="tab-disease" id="nav-tab-disease">
+        <div class="quick-icon icon-cyan"><i class="fa-solid fa-leaf"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_disease">🌿 पौध संजीवनी</div>
+          <div class="quick-sub" data-i18n="sub_disease">पौध संजीवनी व फसल रक्षा</div>
+        </div>
+      </div>
+
+      <div class="quick-card" data-tab="tab-crops" id="nav-tab-crops">
+        <div class="quick-icon icon-gold"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_crops">🌱 फसल समृद्धि</div>
+          <div class="quick-sub" data-i18n="sub_crops">धरती माता की सही फसल</div>
+        </div>
+      </div>
+
+      <div class="quick-card" data-tab="tab-weather" id="nav-tab-weather">
+        <div class="quick-icon icon-blue"><i class="fa-solid fa-cloud-showers-heavy"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_weather">🌧️ मेघ संदेश</div>
+          <div class="quick-sub" data-i18n="sub_weather">मेघ संदेश व जल अमृत</div>
+        </div>
+      </div>
+
+      <div class="quick-card" data-tab="tab-mandi" id="nav-tab-mandi">
+        <div class="quick-icon icon-purple"><i class="fa-solid fa-coins"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_mandi">💰 अन्न मंडी भाव</div>
+          <div class="quick-sub" data-i18n="sub_mandi">मेहनत का सही मोल</div>
+        </div>
+      </div>
+
+      <div class="quick-card" data-tab="tab-audit" id="nav-tab-audit">
+        <div class="quick-icon icon-rose"><i class="fa-solid fa-shield-cat"></i></div>
+        <div>
+          <div class="quick-title" data-i18n="nav_audit">🛡️ सुरक्षा कवच</div>
+          <div class="quick-sub" data-i18n="sub_audit">विश्वसनीय एआई सुरक्षा</div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Viewport -->
+  <main class="main-container">
+
+    <!-- TAB 1: Kisan Mitra (किसान मित्र AI Chat) -->
+    <div class="tab-pane active" id="tab-agronomist">
+      <div class="chat-grid">
+        <div class="glass-card chat-main-card">
+          <div class="card-header-row">
+            <h2 class="card-title">
+              <i class="fa-solid fa-handshake-angle title-icon-green"></i> 
+              <span data-i18n="chat_title">किसान मित्र — आपकी सेवा में</span>
+            </h2>
+            <div class="badge-group">
+              <button id="btnReadChatGreeting" class="btn-voice-mini" title="Read Aloud Greeting">
+                <i class="fa-solid fa-volume-high"></i> <span data-i18n="listen_btn">🔊 आवाज सुनें</span>
+              </button>
+              <span class="diag-badge diag-badge-healthy">
+                <i class="fa-solid fa-circle dot-icon"></i> <span data-i18n="badge_annadata">अन्नदाता का साथी</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="chat-box" id="chatBox">
+            <div class="chat-msg bot">
+              <div class="chat-avatar"><i class="fa-solid fa-seedling"></i></div>
+              <div class="chat-bubble" id="greetingBubble" data-i18n="chat_greeting">
+                प्रणाम अन्नदाता! मैं आपका 'किसान मित्र' हूँ। 🌾<br>
+                धरती माता की सेवा, फसल रक्षा, सही खाद, रांची व झारखंड मंडी भाव या मेघ संदेश (बारिश) के लिए बेझिझक सवाल पूछें!
+              </div>
+            </div>
+          </div>
+
+          <!-- Localized Suggestion Chips -->
+          <div class="suggestion-chips" id="suggestionChips">
+            <button class="chip-btn" data-chip-key="mandi" data-i18n="chip_mandi">💰 रांची मंडी धान भाव</button>
+            <button class="chip-btn" data-chip-key="crop" data-i18n="chip_crop">🌱 धरती माता की सही फसल</button>
+            <button class="chip-btn" data-chip-key="disease" data-i18n="chip_disease">🌿 पौध संजीवनी उपाय</button>
+            <button class="chip-btn" data-chip-key="weather" data-i18n="chip_weather">🌧️ मेघ संदेश व सिंचाई</button>
+          </div>
+
+          <div class="chat-input-box">
+            <input type="text" id="chatInput" class="input-field" data-i18n-placeholder="chat_placeholder" placeholder="किसान मित्र से पूछें (उदा. धान, आलू या सरसों का मंडी भाव क्या है?)..." aria-label="Farmer Chat Input">
+            <button class="btn-voice-mic" id="btnMicInput" title="बोलकर सवाल पूछें (Speak Question)">
+              <i class="fa-solid fa-microphone"></i>
+            </button>
+            <button class="btn-main" id="btnSendChat">
+              <i class="fa-solid fa-paper-plane"></i> <span data-i18n="ask_agronomist">किसान मित्र से पूछें</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Agent Thought & Policy Trace Panel (Hidden) -->
+        <div class="glass-card chat-thinking-card" style="display: none;">
+          <h3 class="thinking-title">
+            <i class="fa-solid fa-microchip"></i> <span data-i18n="thinking_log_title">किसान मित्र विचार व सुरक्षा कवच Log</span>
+          </h3>
+          <div class="thinking-trace-log" id="thinkingTrace">
+            [Kisan Mitra AI System] Active.<br>
+            Jharkhand & Indian Agriculture Knowledge Base Loaded.<br>
+            Google Antigravity Policy Engine: deny("*"), allow("get_weather"), allow("get_mandi_prices"), allow("diagnose_leaf"), allow("crop_recommendation").<br>
+            Ready to serve farmer in selected language.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: Paudh Sanjeevani (पौध संजीवनी Plant Disease Detector) -->
+    <div class="tab-pane" id="tab-disease">
+      <div class="glass-card">
+        <div class="card-header-row">
+          <h2 class="card-title">
+            <i class="fa-solid fa-leaf title-icon-cyan"></i> 
+            <span data-i18n="scan_title">पौध संजीवनी — फसल रक्षा</span>
+          </h2>
+          <button id="btnReadDiseaseAdvice" class="btn-voice-mini" style="display: none;" title="Read Aloud Remedy">
+            <i class="fa-solid fa-volume-high"></i> <span data-i18n="listen_btn">🔊 आवाज सुनें</span>
+          </button>
+        </div>
+
+        <div class="grid-2col">
+          <div>
+            <!-- Dropzone -->
+            <div class="dropzone" id="leafDropzone" style="position: relative; overflow: hidden;">
+              <div class="scanner-line" id="scannerLine" style="display:none;"></div>
+
+              <!-- Transparent file input covering entire dropzone - clicking anywhere triggers it -->
+              <input type="file" id="leafFileInput" accept="image/*"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; z-index: 5;">
+
+              <div id="dropzoneContent" class="dropzone-content" style="pointer-events: none;">
+                <i class="fa-solid fa-cloud-arrow-up dropzone-icon"></i>
+                <p class="dropzone-text" data-i18n="scan_dropzone">पत्ती की फोटो लें या अपलोड करें</p>
+                <p class="dropzone-sub" data-i18n="scan_sub">पौध संजीवनी से पाएं तुरंत उपचार</p>
+                <span style="margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 22px; border-radius: 25px; background: var(--primary-green); color: #fff; font-size: 14px; font-weight: 700; box-shadow: 0 4px 14px rgba(16,185,129,0.35);">
+                  <i class="fa-solid fa-folder-open"></i>
+                  <span data-i18n="btn_browse_photo">फोटो अपलोड करें (Upload Image)</span>
+                </span>
+              </div>
+
+              <div id="leafPreviewContainer" class="leaf-preview-wrapper" style="display: none; pointer-events: none;">
+                <img id="leafPreviewImg" src="" alt="Selected Leaf Preview">
+                <span class="preview-overlay-badge">
+                  <i class="fa-solid fa-camera"></i>
+                  <span data-i18n="btn_change_photo">नई फोटो चुनें (Change Photo)</span>
+                </span>
+                <div id="leafBoundingBox" class="bounding-box-overlay" style="display: none;"></div>
+              </div>
+            </div>
+
+            <div id="fileUploadStatus" class="file-upload-status" style="display: none; margin-top: 8px; font-size: 13px; color: var(--primary-green); font-weight: 600; text-align: center;"></div>
+
+
+
+
+            <!-- Sample Photos Selection -->
+            <div class="sample-section">
+              <p class="sample-section-title" data-i18n="sample_section_title">या नमूना पत्ती फोटो चुनें:</p>
+              <div class="sample-grid">
+                <div class="sample-card active" data-sample="0">
+                  <img src="samples/potato_early_blight.png" onerror="this.onerror=null; this.src='samples/potato_early_blight.png';" alt="Potato Blight">
+                  <div class="sample-name" data-i18n="sample_potato">आलू झुलसा रोग</div>
+                </div>
+                <div class="sample-card" data-sample="1">
+                  <img src="samples/tomato_leaf_mold.png" onerror="this.onerror=null; this.src='samples/tomato_leaf_mold.png';" alt="Tomato Mold">
+                  <div class="sample-name" data-i18n="sample_tomato">टमाटर फफूंदी</div>
+                </div>
+                <div class="sample-card" data-sample="2">
+                  <img src="samples/rice_blast.png" onerror="this.onerror=null; this.src='samples/rice_blast.png';" alt="Rice Blast">
+                  <div class="sample-name" data-i18n="sample_rice">धान ब्लास्ट</div>
+                </div>
+                <div class="sample-card" data-sample="3">
+                  <img src="samples/healthy_leaf.png" onerror="this.onerror=null; this.src='samples/healthy_leaf.png';" alt="Healthy Leaf">
+                  <div class="sample-name" data-i18n="sample_healthy">स्वस्थ पौधा</div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn-main diagnose-btn" id="btnDiagnose">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="scan_btn">पौध संजीवनी जांचें</span>
+            </button>
+          </div>
+
+          <!-- Result Panel -->
+          <div class="diagnosis-result-panel" id="diagnosisResultPanel">
+            <span class="diag-badge diag-badge-warning" id="diagSeverity" data-i18n="diag_severity_warning">सावधानी की आवश्यकता</span>
+            <h3 id="diagCropDisease" class="diag-disease-title">Potato Early Blight (आलू अगेती झुलसा)</h3>
+            <p id="diagConfidence" class="diag-confidence-text">सटीकता: 94.0%</p>
+
+            <div class="result-detail-box detail-symptoms">
+              <h4 class="detail-subtitle" data-i18n="detail_symptoms_title">👁️ लक्षण पहचान</h4>
+              <p id="diagSymptoms" class="detail-desc">पत्तियों पर भूरे काले गोल छल्ले और पीलापन दिखाई देना।</p>
+            </div>
+
+            <div class="result-detail-box detail-organic">
+              <h4 class="detail-subtitle" data-i18n="detail_organic_title">🌿 प्राकृतिक / जैविक उपचार (देसी उपाय)</h4>
+              <p id="diagOrganic" class="detail-desc">नीम की खली (5%) या ट्राइकोडर्मा जैविक दवा (5 ग्राम/लीटर) का छिड़काव करें।</p>
+            </div>
+
+            <div class="result-detail-box detail-chemical">
+              <h4 class="detail-subtitle" data-i18n="detail_chemical_title">🧪 औषधि (सुरक्षित दवा)</h4>
+              <p id="diagChemical" class="detail-desc">मैंकोजेब 75 WP (2 ग्राम/लीटर) पानी में घोलकर 10 दिन में छिड़कें।</p>
+            </div>
+
+            <div class="result-detail-box detail-prevention">
+              <h4 class="detail-subtitle" data-i18n="detail_prevention_title">🛡️ फसल प्रबंधन व बचाव (रोकथाम)</h4>
+              <p id="diagPrevention" class="detail-desc">फसल चक्र अपनाएं, खेत जल निकासी की उचित व्यवस्था रखें और प्रमाणित बीज का प्रयोग करें।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: Fasal Samriddhi (फसल समृद्धि Crop Selection) -->
+    <div class="tab-pane" id="tab-crops">
+      <div class="glass-card">
+        <div class="card-header-row">
+          <h2 class="card-title">
+            <i class="fa-solid fa-wheat-awn title-icon-green"></i> 
+            <span data-i18n="crops_title">फसल समृद्धि — सही फसल चुनाव</span>
+          </h2>
+        </div>
+
+        <div class="grid-1-2">
+          <div>
+            <h3 class="section-sub-title" data-i18n="label_state_season">राज्य व मौसम चुनें</h3>
+            <select id="cropState" class="input-field select-w100 m-bottom-12" aria-label="Select State">
+              <option value="Jharkhand" selected data-i18n="opt_jharkhand">झारखंड (Ranchi, Hazaribagh, Dhanbad)</option>
+              <option value="Punjab" data-i18n="opt_punjab">पंजाब</option>
+              <option value="Uttar Pradesh" data-i18n="opt_up">उत्तर प्रदेश</option>
+              <option value="Bihar" data-i18n="opt_bihar">बिहार</option>
+            </select>
+
+            <select id="cropSeason" class="input-field select-w100 m-bottom-16" aria-label="Select Season">
+              <option value="Kharif" data-i18n="opt_kharif">खरीफ / मानसून (धान, मक्का, अरहर)</option>
+              <option value="Rabi" data-i18n="opt_rabi">रबी / सर्दी (सरसों, गेहूं, चना)</option>
+            </select>
+
+            <h3 class="section-sub-title" data-i18n="label_soil_preset">धरती माता की मिट्टी (1-Tap Preset)</h3>
+            <div class="preset-grid">
+              <div class="preset-card active" data-n="90" data-p="40" data-k="40" data-ph="6.2">
+                <div class="preset-title" data-i18n="preset_red_title">लाल पठारी मिट्टी</div>
+                <div class="preset-sub" data-i18n="preset_red_sub">झारखंड लाल मिट्टी</div>
+              </div>
+              <div class="preset-card" data-n="120" data-p="60" data-k="40" data-ph="6.8">
+                <div class="preset-title" data-i18n="preset_loam_title">उपजाऊ दोमट मिट्टी</div>
+                <div class="preset-sub" data-i18n="preset_loam_sub">घाटी / मैदानी मिट्टी</div>
+              </div>
+              <div class="preset-card" data-n="60" data-p="30" data-k="30" data-ph="5.8">
+                <div class="preset-title" data-i18n="preset_sand_title">टांड / कम उपजाऊ</div>
+                <div class="preset-sub" data-i18n="preset_sand_sub">पहाड़ी / टांड जमीन</div>
+              </div>
+            </div>
+
+            <!-- Custom Soil NPK Controls -->
+            <div class="npk-controls-box">
+              <div class="npk-row">
+                <label for="inputN">N (नाइट्रोजन): <span id="valN">90</span> kg/ha</label>
+                <input type="range" id="inputN" min="10" max="200" value="90" class="slider-input">
+              </div>
+              <div class="npk-row">
+                <label for="inputP">P (फास्फोरस): <span id="valP">40</span> kg/ha</label>
+                <input type="range" id="inputP" min="10" max="150" value="40" class="slider-input">
+              </div>
+              <div class="npk-row">
+                <label for="inputK">K (पोटाश): <span id="valK">40</span> kg/ha</label>
+                <input type="range" id="inputK" min="10" max="150" value="40" class="slider-input">
+              </div>
+            </div>
+
+            <button class="btn-main recommend-btn" id="btnRecommendCrops">
+              <i class="fa-solid fa-seedling"></i> <span data-i18n="btn_recommend">समृद्ध फसल चुनें</span>
+            </button>
+          </div>
+
+          <div id="cropResultsList" class="crop-results-wrapper">
+            <!-- Dynamically Populated via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: Megh Sandesh (मेघ संदेश Weather Advisor) -->
+    <div class="tab-pane" id="tab-weather">
+      <div class="glass-card">
+        <div class="card-header-row">
+          <h2 class="card-title">
+            <i class="fa-solid fa-cloud-showers-heavy title-icon-cyan"></i> 
+            <span data-i18n="weather_title">मेघ संदेश एवं जल अमृत</span>
+          <div class="badge-group">
+            <button id="btnReadWeatherAdvice" class="btn-voice-mini" title="Read Aloud Weather Advice">
+              <i class="fa-solid fa-volume-high"></i> <span data-i18n="listen_btn">🔊 आवाज सुनें</span>
+            </button>
+            <span class="location-badge">
+              <i class="fa-solid fa-location-dot"></i> Ranchi, Jharkhand
+            </span>
+          </div>
+        </div>
+
+        <div class="weather-alert-banner">
+          <i class="fa-solid fa-cloud-showers-heavy weather-alert-icon"></i>
+          <div>
+            <h4 class="weather-alert-title" data-i18n="weather_warning_title">⚠️ मेघ संदेश: भारी बारिश की चेतावनी</h4>
+            <p class="weather-alert-desc" id="weatherAlertMsg" data-i18n="weather_warning">रांची व आसपास अगले 48 घंटे में तेज बारिश का अनुमान। आज फसल में दवा या खाद न डालें और सिंचाई पानी बचाएं!</p>
+          </div>
+        </div>
+
+        <h3 class="forecast-section-title" data-i18n="label_forecast_7days">7-दिवसीय मेघ संदेश पूर्वानुमान</h3>
+        <div class="forecast-row" id="forecastRow">
+          <!-- Dynamically Populated via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: Ann Mandi Bhav (अन्न मंडी भाव Mandi Analytics) -->
+    <div class="tab-pane" id="tab-mandi">
+      <div class="glass-card">
+        <div class="card-header-row">
+          <h2 class="card-title">
+            <i class="fa-solid fa-coins title-icon-gold"></i> 
+            <span data-i18n="mandi_title">अन्न मंडी भाव — आपकी मेहनत का सही मोल</span>
+          </h2>
+          <div class="mandi-filter-group">
+            <input type="text" id="mandiSearchInput" class="input-field mandi-search-input" data-i18n-placeholder="mandi_search_placeholder" placeholder="फसल या मंडी खोजें (उदा. धान, आलू, गेहूं)..." aria-label="Search Commodity or Mandi">
+            <select id="mandiStateFilter" class="input-field mandi-filter-select" aria-label="Filter Mandi State">
+              <option value="Jharkhand" selected>झारखंड (रांची, हजारीबाग, धनबाद)</option>
+              <option value="All">भारत की प्रमुख मंडियां</option>
+              <option value="Punjab">पंजाब</option>
+              <option value="Haryana">हरियाणा</option>
+              <option value="Uttar Pradesh">उत्तर प्रदेश</option>
+              <option value="Gujarat">गुजरात</option>
+              <option value="Maharashtra">महाराष्ट्र</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Crop Category Filter Tabs -->
+        <div class="mandi-category-pills" id="mandiCategoryPills">
+          <button class="cat-pill active" data-category="all" data-i18n="mandi_cat_all">🌐 सभी फसलें</button>
+          <button class="cat-pill" data-category="cereals" data-i18n="mandi_cat_cereals">🌾 अनाज (धान, गेहूं, मक्का)</button>
+          <button class="cat-pill" data-category="vegetables" data-i18n="mandi_cat_vegetables">🥔 सब्जियां (आलू, टमाटर, मिर्च)</button>
+          <button class="cat-pill" data-category="pulses_oilseeds" data-i18n="mandi_cat_pulses">🌻 दलहन व तिलहन (सरसों, अरहर)</button>
+          <button class="cat-pill" data-category="cash_crops" data-i18n="mandi_cat_cash">🌿 नकदी फसलें (कपास, जूट)</button>
+        </div>
+
+        <div class="mandi-grid" id="mandiGrid">
+          <!-- Dynamically Populated via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 6: Suraksha Kavach (सुरक्षा कवच Audit Shield) -->
+    <div class="tab-pane" id="tab-audit">
+      <div class="glass-card">
+        <div class="card-header-row">
+          <h2 class="card-title">
+            <i class="fa-solid fa-shield-cat title-icon-rose"></i> 
+            <span data-i18n="audit_title">सुरक्षा कवच — गूगल एआई मॉनिटर</span>
+          </h2>
+          <button class="btn-main audit-refresh-btn" id="btnRefreshAudit">
+            <i class="fa-solid fa-rotate-right"></i> <span data-i18n="btn_refresh_audit">अपडेट करें</span>
+          </button>
+        </div>
+
+        <div class="audit-policy-box">
+          <h3 class="audit-policy-title" data-i18n="policy_title">सुरक्षा नीति</h3>
+          <p class="audit-policy-desc" data-i18n="policy_desc">अन्नदाता किसान के लिए 100% सुरक्षित, सत्यापित एवं प्रामाणिक एआई सलाह।</p>
+        </div>
+
+        <div class="table-responsive">
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th data-i18n="audit_header_time">समय</th>
+                <th data-i18n="audit_header_action">कार्रवाई</th>
+                <th data-i18n="audit_header_decision">सुरक्षा निर्णय</th>
+                <th data-i18n="audit_header_reason">कारण</th>
+              </tr>
+            </thead>
+            <tbody id="auditTableBody">
+              <!-- Dynamically Populated via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- App Script -->
+  <script src="app.js?v=20260812" charset="utf-8"></script>
+</body>
+</html>
